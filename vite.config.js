@@ -17,6 +17,7 @@ export default defineConfig({
       webp: { quality: 75 }
     }),
   ],
+  base: '/donut-club/',
   build: {
     rollupOptions: {
       output: {
